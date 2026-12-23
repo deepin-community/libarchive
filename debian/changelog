@@ -4,6 +4,9 @@ libarchive (3.7.4-4+deb13u1deepin6) unstable; urgency=medium
   * fix(cve): CVE-2026-17591 (low) - archive_entry: handle aliased Mac
     metadata copies   Upstream:
     https://github.com/libarchive/libarchive/pull/3318
+  * fix(cve): CVE-2026-45110 (medium) - archive_match: normalize
+    exclusions to Unicode Form D   Upstream:
+    https://github.com/libarchive/libarchive/pull/3359
 
  -- deepin-ci-robot <packages@deepin.org>  Fri, 07 Aug 2026 17:48:34 +0800
 
