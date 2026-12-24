@@ -1,20 +1,24 @@
 libarchive (3.7.4-4+deb13u1deepin6) unstable; urgency=medium
 
-  * fix(cve): CVE-2026-16517
+  * fix(cve): CVE-2026-16517 (low) - zip: avoid signed overflow in
+    encrypted size checks
+    Upstream: https://github.com/libarchive/libarchive/commit/1c6e7b491f60fce335c20a9692f870d1f1ca39aa
   * fix(cve): CVE-2026-17591 (low) - archive_entry: handle aliased Mac
-    metadata copies   Upstream:
-    https://github.com/libarchive/libarchive/pull/3318
+    metadata copies
+    Upstream: https://github.com/libarchive/libarchive/pull/3318
   * fix(cve): CVE-2026-45110 (medium) - archive_match: normalize
-    exclusions to Unicode Form D   Upstream:
-    https://github.com/libarchive/libarchive/pull/3359
+    exclusions to Unicode Form D
+    Upstream: https://github.com/libarchive/libarchive/pull/3359
 
- -- deepin-ci-robot <packages@deepin.org>  Fri, 07 Aug 2026 17:48:34 +0800
+ -- deepin-ci-robot <packages@deepin.org>  Thu, 24 Dec 2026 15:30:00 +0800
 
 libarchive (3.7.4-4+deb13u1deepin5) unstable; urgency=medium
 
-  * fix(cve): CVE-2026-15028
+  * fix(cve): CVE-2026-15028 (low) - tar: fix 1-byte OOB read in number
+    parsing (tar_atol_base_n)
+    Upstream: https://github.com/libarchive/libarchive/commit/f93abd161ec37326c566f4f0efcd44fe7a66dd95
 
- -- deepin-ci-robot <packages@deepin.org>  Fri, 07 Aug 2026 17:37:09 +0800
+ -- deepin-ci-robot <packages@deepin.org>  Wed, 23 Dec 2026 08:14:31 +0800
 
 libarchive (3.7.4-4+deb13u1deepin4) unstable; urgency=medium
 
