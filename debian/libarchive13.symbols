@@ -236,6 +236,7 @@ libarchive.so.13 libarchive13 #MINVER#
  archive_match_path_unmatched_inclusions_next@Base 3.0.4
  archive_match_path_unmatched_inclusions_next_w@Base 3.0.4
  archive_match_set_inclusion_recursion@Base 3.4.0
+ archive_match_set_pattern_normalization@Base 3.7.4-4+deb13u1deepin6
  archive_match_time_excluded@Base 3.0.4
 #MISSING: 3.6.2-1# archive_mstring_clean@Base 3.0.4
 #MISSING: 3.6.2-1# archive_mstring_copy@Base 3.0.4
